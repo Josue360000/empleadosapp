@@ -5,62 +5,17 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-    <EditText
-        android:id="@+id/etNombre"
+    <Button
+        android:id="@+id/btnNuevoEmpleado"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Nombre" />
-
-    <EditText
-        android:id="@+id/etApellido"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Apellido" />
-
-    <EditText
-        android:id="@+id/etPuesto"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Puesto" />
-
-    <EditText
-        android:id="@+id/etDepartamento"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Departamento" />
-
-    <EditText
-        android:id="@+id/etCorreo"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:inputType="textEmailAddress"
-        android:hint="Correo" />
-
-    <EditText
-        android:id="@+id/etTelefono"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:inputType="phone"
-        android:hint="Telefono" />
-
-    <EditText
-        android:id="@+id/etSalario"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:inputType="numberDecimal"
-        android:hint="Salario" />
-
-    <EditText
-        android:id="@+id/etFechaIngreso"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Fecha Ingreso (DD/MM/AAAA)" />
+        android:text="Nuevo Empleado" />
 
     <Button
-        android:id="@+id/btnGuardar"
+        android:id="@+id/btnVerMapa"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Guardar / Actualizar" />
+        android:text="Ver Mapa" />
 
     <Button
         android:id="@+id/btnCerrarSesion"

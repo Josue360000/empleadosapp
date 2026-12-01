@@ -11,11 +11,13 @@ public class Empleado {
     private String salario;
     private String fechaIngreso;
     private String uidCreador;
+    private double latitud;
+    private double longitud;
 
     public Empleado() {
     }
 
-    public Empleado(String id, String nombre, String apellido, String puesto, String departamento, String correo, String telefono, String salario, String fechaIngreso, String uidCreador) {
+    public Empleado(String id, String nombre, String apellido, String puesto, String departamento, String correo, String telefono, String salario, String fechaIngreso, String uidCreador, double latitud, double longitud) {
         this.id = id;
         this.nombre = nombre;
         this.apellido = apellido;
@@ -26,6 +28,8 @@ public class Empleado {
         this.salario = salario;
         this.fechaIngreso = fechaIngreso;
         this.uidCreador = uidCreador;
+        this.latitud = latitud;
+        this.longitud = longitud;
     }
 
     public String getId() { return id; }
@@ -48,4 +52,8 @@ public class Empleado {
     public void setFechaIngreso(String fechaIngreso) { this.fechaIngreso = fechaIngreso; }
     public String getUidCreador() { return uidCreador; }
     public void setUidCreador(String uidCreador) { this.uidCreador = uidCreador; }
+    public double getLatitud() { return latitud; }
+    public void setLatitud(double latitud) { this.latitud = latitud; }
+    public double getLongitud() { return longitud; }
+    public void setLongitud(double longitud) { this.longitud = longitud; }
 }

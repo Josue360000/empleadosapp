@@ -12,6 +12,7 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.empleadosapp.modelos.Empleado;
+import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.database.DatabaseReference;
 import com.google.firebase.database.FirebaseDatabase;
 import com.example.empleadosapp.R;
@@ -53,7 +54,12 @@ public class EmpleadoAdapter extends RecyclerView.Adapter<EmpleadoAdapter.Emplea
         });
 
         holder.itemView.setOnLongClickListener(v -> {
-            mostrarDialogoEliminar(empleado);
+            String uidActual = FirebaseAuth.getInstance().getCurrentUser().getUid();
+            if (empleado.getUidCreador().equals(uidActual)) {
+                mostrarDialogoEliminar(empleado);
+            } else {
+                Toast.makeText(context, "No puedes eliminar un registro ajeno", Toast.LENGTH_SHORT).show();
+            }
             return true;
         });
     }
