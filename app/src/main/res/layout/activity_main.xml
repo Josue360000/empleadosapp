@@ -62,6 +62,18 @@
         android:layout_height="wrap_content"
         android:text="Guardar / Actualizar" />
 
+    <Button
+        android:id="@+id/btnCerrarSesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerrar Sesion" />
+
+    <Button
+        android:id="@+id/btnErrorTest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Provocar Error Test" />
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerView"
         android:layout_width="match_parent"
